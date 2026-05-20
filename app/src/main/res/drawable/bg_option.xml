@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Selected state: blue tinted background -->
+    <item android:state_selected="true">
+        <ripple xmlns:android="http://schemas.android.com/apk/res/android"
+            android:color="@color/ios_blue_ripple">
+            <item>
+                <shape android:shape="rectangle">
+                    <solid android:color="@color/ios_blue_selected_bg" />
+                    <stroke
+                        android:width="1.5dp"
+                        android:color="@color/ios_blue" />
+                    <corners android:radius="16dp" />
+                </shape>
+            </item>
+        </ripple>
+    </item>
+
+    <!-- Pressed -->
+    <item android:state_pressed="true">
+        <ripple xmlns:android="http://schemas.android.com/apk/res/android"
+            android:color="@color/ios_ripple">
+            <item>
+                <shape android:shape="rectangle">
+                    <solid android:color="@color/ios_grouped_bg" />
+                    <corners android:radius="16dp" />
+                </shape>
+            </item>
+        </ripple>
+    </item>
+
+    <!-- Default -->
+    <item>
+        <ripple xmlns:android="http://schemas.android.com/apk/res/android"
+            android:color="@color/ios_ripple">
+            <item>
+                <shape android:shape="rectangle">
+                    <solid android:color="@color/ios_grouped_bg" />
+                    <corners android:radius="16dp" />
+                </shape>
+            </item>
+        </ripple>
+    </item>
+
+</selector>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">4G5G</string>
+
+    <!-- Popup -->
+    <string name="network_mode">Network Mode</string>
+    <string name="select_a_mode">Choose a connection type</string>
+    <string name="popup_footer">Tap to switch — system screen opens briefly</string>
+    <string name="close">Close</string>
+
+    <!-- Modes -->
+    <string name="mode_5g_title">5G Only</string>
+    <string name="mode_5g_subtitle">NR only — fastest where covered</string>
+    <string name="mode_4g_title">4G Only</string>
+    <string name="mode_4g_subtitle">LTE only — stable, wide coverage</string>
+    <string name="mode_dual_title">5G / 4G</string>
+    <string name="mode_dual_subtitle">NR + LTE — automatic fallback</string>
+
+    <!-- Status -->
+    <string name="switching_to">Switching to %1$s…</string>
+    <string name="switching_to_on_sim">Switching to %1$s on %2$s…</string>
+    <string name="error_no_system_ui">Couldn\'t open the system network screen on this device.</string>
+    <string name="error_open_settings">Couldn\'t open Accessibility settings.</string>
+
+    <!-- Accessibility request -->
+    <string name="a11y_dialog_title">Enable Accessibility</string>
+    <string name="a11y_dialog_message">4G5G uses Android\'s Accessibility Service to tap the right option on the system network screen for you. No data leaves your device.\n\nTap Open Settings, then enable 4G5G.</string>
+    <string name="a11y_dialog_open">Open Settings</string>
+    <string name="cancel">Cancel</string>
+    <string name="clear">Clear</string>
+    <string name="back">Back</string>
+
+    <!-- Settings screen -->
+    <string name="settings_title">Settings</string>
+    <string name="section_appearance">APPEARANCE</string>
+    <string name="theme">Theme</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_auto">Auto</string>
+
+    <string name="section_behavior">BEHAVIOR</string>
+    <string name="haptic_feedback">Haptic feedback</string>
+    <string name="haptic_feedback_desc">Light vibration when you tap an option</string>
+    <string name="auto_dismiss">Auto-close popup</string>
+    <string name="auto_dismiss_desc">Close the popup automatically after a switch</string>
+
+    <string name="section_permissions">PERMISSIONS</string>
+    <string name="a11y_enabled">Enabled</string>
+    <string name="a11y_disabled">Not enabled — tap to open Settings</string>
+
+    <string name="section_history">HISTORY</string>
+    <string name="total_switches">Total switches</string>
+    <string name="history_count">%1$d</string>
+    <string name="clear_history">Clear history</string>
+    <string name="clear_history_title">Clear history?</string>
+    <string name="clear_history_message">This will remove all recorded mode switches. This action cannot be undone.</string>
+    <string name="history_cleared">History cleared</string>
+
+    <string name="section_about">ABOUT</string>
+
+    <!-- SIM selector -->
+    <string name="sim_label_short">SIM %1$d</string>
+    <string name="sim_permission_title">Allow SIM access</string>
+    <string name="sim_permission_message">4G5G needs the Phone permission to detect which SIMs are active so you can choose which one to switch. Mode changes are still applied via Accessibility.</string>
+    <string name="sim_permission_grant">Grant</string>
+    <string name="sim_permission_denied">SIM access denied. Only your default SIM can be switched. Open Settings to grant.</string>
+    <string name="section_sim">SIM</string>
+    <string name="sim_permission_row">Phone permission</string>
+    <string name="sim_permission_granted">Granted</string>
+    <string name="sim_permission_not_granted">Not granted — tap to grant</string>
+
+    <!-- Accessibility service -->
+    <string name="accessibility_service_label">4G5G</string>
+    <string name="accessibility_service_description">Allows 4G5G to tap the correct option on the system\'s network type chooser so you don\'t have to. The service only activates when you select a mode from the app, and only interacts with the network settings screen.</string>
+</resources>

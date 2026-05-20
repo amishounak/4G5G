@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- iOS system colors -->
+    <color name="ios_blue">#007AFF</color>
+    <color name="ios_blue_selected_bg">#1A007AFF</color>
+    <color name="ios_blue_ripple">#33007AFF</color>
+    <color name="ios_green">#34C759</color>
+    <color name="ios_red">#FF3B30</color>
+    <color name="ios_orange">#FF9500</color>
+    <color name="ios_purple">#AF52DE</color>
+
+    <!-- iOS neutrals -->
+    <color name="ios_background">#F2F2F7</color>
+    <color name="ios_surface">#FFFFFF</color>
+    <color name="ios_grouped_bg">#F2F2F7</color>
+    <color name="ios_secondary_label">#8E8E93</color>
+    <color name="ios_tertiary_label">#C7C7CC</color>
+    <color name="ios_separator">#3C3C432A</color>
+    <color name="ios_ripple">#0F000000</color>
+
+    <color name="ios_on_surface">#000000</color>
+    <color name="ios_on_background">#000000</color>
+
+    <!-- Scrim under popup -->
+    <color name="popup_scrim">#80000000</color>
+</resources>
